@@ -1,0 +1,12 @@
+node_modules
+build
+*.log
+.env
+.env.*
+!.env.example
+.dockerignore
+
+# Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/

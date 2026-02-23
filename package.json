@@ -1,0 +1,29 @@
+{
+    "name": "ts-starter",
+    "version": "1.0.0",
+    "description": "Modern typescript nodejs starter",
+    "main": "build/main.js",
+    "scripts": {
+        "dev": "node --env-file=.env --watch src/main.ts",
+        "build": "tsc",
+        "start": "node build/main.js",
+        "lint": "biome check .",
+        "lint:fix": "biome check --write .",
+        "format": "biome format --write .",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "author": "mulf",
+    "license": "MIT",
+    "type": "module",
+
+    "devDependencies": {
+        "@biomejs/biome": "2.4.4",
+        "@types/node": "24.10.13",
+        "lefthook": "2.1.1",
+        "typescript": "5.9.3",
+        "vitest": "^4.0.18"
+    },
+    "dependencies": {}
+}
